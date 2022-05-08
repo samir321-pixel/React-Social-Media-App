@@ -1,9 +1,8 @@
 import express from "express";
+import { getPosts, createPost } from '../controllers/posts.js';
+const router = express.Router();
 
-const router =express.Router();
-
-router.get('/',(req,res)=>{
-    req.send("This Works!")
-})
+router.get('/', getPosts);
+router.get('/', createPost);
 
 export default router;
